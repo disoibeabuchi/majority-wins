@@ -1,0 +1,22 @@
+export const QUESTIONS = [
+  {category:'Would You Rather', prompt:'What would most people choose?', a:'Be rich but unknown', b:'Be famous but broke'},
+  {category:'Friends', prompt:'What would your group choose?', a:'Cancel plans and stay home', b:'Go out even when tired'},
+  {category:'Lifestyle', prompt:'Pick the dream perk:', a:'Unlimited free food', b:'Unlimited free travel'},
+  {category:'Chaos', prompt:'Which side would win the group vote?', a:'Fight one horse-sized duck', b:'Fight 100 duck-sized horses'},
+  {category:'Food', prompt:'What is the crowd choosing?', a:'Pizza for every meal', b:'Tacos for every meal'},
+  {category:'Entertainment', prompt:'Which would most people rather give up?', a:'Music for a year', b:'Movies and shows for a year'},
+  {category:'Money', prompt:'Which would the majority take?', a:'$10,000 right now', b:'A 10% chance at $1 million'},
+  {category:'Travel', prompt:'Choose the more popular trip:', a:'Beach vacation', b:'City adventure'},
+  {category:'School', prompt:'What would most students prefer?', a:'No homework ever', b:'School starts at 11 AM'},
+  {category:'Random', prompt:'Which would most people pick?', a:'Read minds', b:'Teleport anywhere'},
+  {category:'Friends', prompt:'What is more likely to get forgiven?', a:'Being 30 minutes late', b:'Canceling at the last minute'},
+  {category:'Food', prompt:'Which is the stronger craving?', a:'Sweet snacks', b:'Salty snacks'},
+  {category:'Lifestyle', prompt:'Which sounds better?', a:'4-day work week', b:'Work from anywhere'},
+  {category:'Chaos', prompt:'What would most people survive longer with?', a:'No phone for a month', b:'No social media for a month'},
+  {category:'Entertainment', prompt:'Pick the crowd favorite:', a:'Concert', b:'Music festival'},
+  {category:'Money', prompt:'What would the majority choose?', a:'Own a house', b:'Travel the world for free'},
+  {category:'Personality', prompt:'Which is more people’s vibe?', a:'Plan everything', b:'Go with the flow'},
+  {category:'Friends', prompt:'What is worse?', a:'Spoiler for a show', b:'Being left on read'},
+  {category:'Travel', prompt:'Which would people rather do?', a:'Road trip with friends', b:'Solo international trip'},
+  {category:'Random', prompt:'Pick a superpower:', a:'Time pause', b:'Instantly learn any skill'}
+];
